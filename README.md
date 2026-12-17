@@ -1,4 +1,22 @@
-# Business Analytics Portfolio
+# Business Analytics & AI Product Portfolio
+
+## AI 产品作品集
+
+> **复现声明｜以下 PRD、项目说明和 Demo 均由我根据在滴滴实习期间的记忆重新整理和制作，非滴滴内部原版文档或产品。**
+>
+> 作品包含个人延伸设计。演示使用模拟数据和本地规则，未连接公司系统、真实交易或在线模型。
+
+| 项目 | 设计与验证 | 查看作品 |
+| --- | --- | --- |
+| 加油优惠推荐 | 区分“加 180 元”和“最多付 180 元”，处理会员资格、预算变更和确认前优惠失效。用 1,500 组模拟输入核对预算模式的报价规则。 | [产品需求文档 · 3 页](pricing-prd.pdf) |
+| AI 周会填报助手 | 从看板漏查一组用户的案例出发，梳理自动取数、指标复算、异常重查与人工审核的分工。 | [项目设计与技术实现 · 6 页](weekly-assistant.pdf) |
+| 新用户召回 | 根据预算和优惠券配置经历，设计超预算与漏选投放终端的提交前检查。 | 见下方演示 |
+
+**[下载三个项目的交互演示](https://github.com/huaxu0907-spec/business-analytics-portfolio/raw/refs/heads/main/demo.html)** · 保存 HTML 后用 Chrome 或 Edge 打开，支持离线操作。可先将实付上限从 174 元改为 175 元，观察跨过优惠门槛后推荐金额的变化。
+
+---
+
+## Business Analytics Portfolio
 
 This portfolio presents an end-to-end business analytics case built around merchant performance diagnosis, GMV decline analysis, SQL/Python analysis, interactive dashboards, anomaly detection, and automated weekly reporting.
 
